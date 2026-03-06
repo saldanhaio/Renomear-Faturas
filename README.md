@@ -1,10 +1,10 @@
-# 📄 Renomeador de Faturas — Roraima Energia S.A.
+#  Renomeador de Faturas — Roraima Energia S.A.
 
 Script Python para renomear automaticamente faturas em PDF da Roraima Energia, extraindo o **Código Único** e o **Mês Faturado** diretamente do documento.
 
 ---
 
-## 📁 Estrutura esperada
+##  Estrutura esperada
 
 ```
 pasta-do-projeto/
@@ -15,7 +15,7 @@ pasta-do-projeto/
 
 ---
 
-## ✅ Pré-requisitos
+##  Pré-requisitos
 
 - Python 3.10 ou superior
 - Biblioteca `pdfplumber`
@@ -28,7 +28,7 @@ pip install pdfplumber
 
 ---
 
-## ▶️ Como usar
+##  Como usar
 
 1. Coloque os arquivos PDF das faturas na pasta `input/`
 2. Execute o script:
@@ -43,7 +43,7 @@ python renomear_faturas.py
 
 ---
 
-## 📝 Padrão de nomenclatura
+##  Padrão de nomenclatura
 
 Os arquivos são renomeados seguindo o formato:
 
@@ -60,7 +60,7 @@ AAAA-MM-CODIGOUNICO.pdf
 
 ---
 
-## ⚙️ Como o script funciona
+##  Como o script funciona
 
 1. Varre todos os arquivos `.pdf` dentro da pasta `input/`
 2. Para cada arquivo, extrai o texto completo usando `pdfplumber`
@@ -71,7 +71,7 @@ AAAA-MM-CODIGOUNICO.pdf
 
 ---
 
-## 🔧 Configuração
+##  Configuração
 
 As pastas de entrada e saída podem ser alteradas no início do script:
 
@@ -89,7 +89,7 @@ OUTPUT_DIR = r"C:\Users\Samuel\Documents\faturas\output"
 
 ---
 
-## ⚠️ Observações
+## Observações
 
 - O script foi desenvolvido e testado para faturas da **Roraima Energia S.A.**
 - Faturas de outras distribuidoras podem ter layout diferente e não ser reconhecidas
